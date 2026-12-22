@@ -3,11 +3,22 @@
   "@type": "Person",
   "name": "Prachi Zala",
   "alternateName": "Zala Prachi",
-  "jobTitle": "Full Stack Developer",
-  "worksFor": {
-    "@type": "Organization",
-    "name": "Udaan",
-    "url": "https://udaan.com"
+  "jobTitle": "Junior AI Developer Intern & Full Stack Developer",
+  "worksFor": [
+    {
+      "@type": "Organization",
+      "name": "Catalyzer (Skill Division, Chiripal Group)",
+      "url": "https://catalyzer.one/"
+    },
+    {
+      "@type": "Organization",
+      "name": "Udaanworks",
+      "url": "https://udaanworks.com/"
+    }
+  ],
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Shanti Business School"
   },
   "address": {
     "@type": "PostalAddress",
@@ -15,31 +26,27 @@
     "addressRegion": "Gujarat",
     "addressCountry": "IN"
   },
-  "url": "https://prachizala.github.io/prachi-portfolio/",
-  "image": "https://github.com/prachizala.png",
+  "url": "https://prachizala.vercel.app/",
+  "image": "https://prachizala.vercel.app/image/profile.jpeg",
   "sameAs": [
     "https://github.com/prachizala",
-    "https://www.linkedin.com/in/zala-prachi-74a08b334/"
+    "https://www.linkedin.com/in/prachi-zala-74a08b334/"
   ],
   "knowsAbout": [
     "Python",
+    "Selenium",
+    "AWS",
+    "React",
+    "Next.js",
+    "TypeScript",
     "FastAPI",
-    "Pydantic",
-    "REST APIs",
+    "Automation",
     "PostgreSQL",
-    "SQLite",
-    "JavaScript",
-    "HTML5",
-    "CSS3",
-    "Java",
-    "OpenCV",
-    "scikit-learn",
-    "Pandas",
-    "NumPy",
-    "Pytest",
-    "Git",
-    "GitHub Actions",
-    "Postman",
-    "Distributed Systems"
+    "Redis",
+    "Celery",
+    "Docker",
+    "Distributed Systems",
+    "Machine Learning",
+    "Applied AI"
   ]
 }
