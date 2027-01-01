@@ -1,15 +1,16 @@
 # Prachi Zala — Personal Engineering Portfolio 🌐
 
-[![Live Site](https://img.shields.io/badge/Live_Site-GitHub_Pages-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://prachizala.github.io/prachi-portfolio/)
+[![Live Site](https://img.shields.io/badge/Live_Site-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://prachizala.vercel.app/)
+[![GitHub Pages](https://img.shields.io/badge/Mirror-GitHub_Pages-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://prachizala.github.io/prachi-portfolio/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Tests Passing](https://img.shields.io/badge/Tests-7%20Passing-10B981?style=for-the-badge&logo=pytest&logoColor=white)](tests/)
+[![Tests Passing](https://img.shields.io/badge/Tests-11%20Passing-10B981?style=for-the-badge&logo=pytest&logoColor=white)](tests/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](LICENSE)
 
 > **High-performance, zero-framework personal developer portfolio showcasing production backends, computer vision applications, and data analytics systems.**
 
-Live Deployment: **[https://prachizala.github.io/prachi-portfolio/](https://prachizala.github.io/prachi-portfolio/)**
+Live Deployment: **[https://prachizala.vercel.app/](https://prachizala.vercel.app/)** *(Mirror: [GitHub Pages](https://prachizala.github.io/prachi-portfolio/))*
 
 ---
 
@@ -32,17 +33,17 @@ This portfolio is hand-crafted with pure semantic HTML5, modern CSS3, and vanill
 +-------------------------------------------------------------------------+
 |                                                                         |
 |  👋 Hi, I'm Prachi Zala                                                 |
-|  Python Developer | AI & Data Analytics Engineer                        |
+|  Jr. AI Dev Intern @ Catalyzer | Full Stack Dev @ Udaanworks            |
 |  BCA Student @ Ahmedabad, Gujarat                                       |
 |                                                                         |
 |  [View Featured Projects]    [Download Resume (PDF)]                    |
 |                                                                         |
 +-------------------------------------------------------------------------+
 |  PROJECT SHOWCASE:                                                      |
-|  * AI Smart Attendance System (OpenCV + Geofencing + Streamlit)          |
-|  * Student Performance Predictor (Pandas + Scikit-Learn Dashboard)      |
-|  * Mood Tracker with NLP (Sentiment Analysis + VADER + Streamlit)        |
-|  * Sales & Expense Analytics (Plotly + Data Cleaning Pipeline)          |
+|  * StreamForge (Next.js 14 + Go Gateway + Rust Kernel)                  |
+|  * NyayaSutra (Voice-First Legal AI + RAG + BNS 2023 Concordance)       |
+|  * distributed-task-engine (FastAPI + Celery + Redis + PostgreSQL)      |
+|  * PulseSync (Offline-First Flutter + FastAPI + WebSockets + SQLite)    |
 +-------------------------------------------------------------------------+
 ```
 *(Screenshot placeholder: `./image/portfolio-preview.png`)*
@@ -55,7 +56,7 @@ This portfolio is hand-crafted with pure semantic HTML5, modern CSS3, and vanill
 * 🌓 **Automatic Day/Night Dark Mode:** Listens to system preferences via CSS `prefers-color-scheme: dark` with carefully selected CSS custom property tokens.
 * 📐 **Fluid Typography & Adaptive Layouts:** Utilizes CSS `clamp()` and CSS Grid/Flexbox for seamless transitions without layout clipping.
 * 📱 **SEO & Rich Social Cards:** Pre-configured OpenGraph (`og:title`, `og:description`, `og:image`) and Twitter Cards for rich link previews when shared on LinkedIn, Twitter, or Discord.
-* 🧪 **Automated Test Suite:** Built-in Python test suite (`tests/test_portfolio.py`) validating HTML structure, accessibility attributes, internal anchor integrity, and assets.
+* 🧪 **Automated Test Suite (11 Checks):** Built-in Python test suite (`tests/test_portfolio.py`) validating HTML structure, SEO/OpenGraph tags, JSON-LD schema integrity (including duplicate-key detection), raw markup/TODO hygiene, CRLF line endings, link schemes, accessibility attributes, and assets.
 
 ---
 
@@ -86,7 +87,7 @@ prachi-portfolio/
 │
 └── tests/                  # Automated validation tests
     ├── __init__.py
-    └── test_portfolio.py   # DOM, SEO, a11y, and anchor integrity checks
+    └── test_portfolio.py   # 11 checks: DOM, SEO, JSON-LD, hygiene, a11y, and links
 ```
 
 ---
@@ -122,14 +123,12 @@ python -m unittest tests/test_portfolio.py
 
 ---
 
----
-
 ## 👩‍💻 Author & Maintainer
 
 **Prachi Zala (Zala Prachi)**  
 *Junior AI Developer Intern @ Catalyzer (Skill Division, Chiripal Group) • Full Stack Developer @ Udaanworks (Remote) — Ahmedabad, Gujarat, India*
 
-- 🌐 **Portfolio:** [prachizala.github.io/prachi-portfolio](https://prachizala.github.io/prachi-portfolio/)
+- 🌐 **Portfolio:** [prachizala.vercel.app](https://prachizala.vercel.app/) *(Mirror: [GitHub Pages](https://prachizala.github.io/prachi-portfolio/))*
 - 💼 **LinkedIn:** [linkedin.com/in/prachi-zala-74a08b334](https://www.linkedin.com/in/prachi-zala-74a08b334/)
 - 🐙 **GitHub:** [@prachizala](https://github.com/prachizala)
 - 📧 **Email:** [prachizala2003@gmail.com](mailto:prachizala2003@gmail.com)
